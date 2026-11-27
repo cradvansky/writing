@@ -1,10 +1,10 @@
 # Writing - Status
 
-**Phase:** Build (V1 shipped 2026-05-27)
+**Phase:** In use (V1 shipped 2026-05-27)
 **Priority:** Medium
-**Last Session:** 2026-05-27
+**Last Session:** 2026-11-27
 **GitHub:** https://github.com/cradvansky/writing (forked from jonocatliff/writing)
-**Next Focus:** Real-world test - draft a LinkedIn post + cold email via the skills and iterate `me/*.md` based on what feels off
+**Next Focus:** Keep `me/email-voice.md` the one source every email writer reads; fold Chris's own edits back into it
 
 ## V1 shipped
 
@@ -34,6 +34,13 @@ All 8 dossier files filled with verbatim quotes plus `> source:` provenance. Em-
 - `ingest_granola.py` - reads from `rad_dashboard.granola.meetings`, requires `GRANOLA_PG_PASSWORD` env (or falls back to `/var/www/rad-dashboard/granola/builder/.env`)
 - `ingest_linkedin.py` - calls n8n proxy
 - `ingest_outlook.py` - calls n8n proxy
+
+## Since V1 (2026-11)
+
+- **11-13:** `me/email-voice.md` is the single email voice file every writer on the box reads (from Chris's 11-13 answers). `me/announcements/` holds his RadRoot and free-website announcements.
+- **11-15:** three LinkedIn article drafts (`linkedin-articles/`), sourced claims only; RadRoot "start with their why" talk track, article and post (`radroot-start-with-their-why/`).
+- **11-18 to 11-24:** warm notes for people Chris knows (his three cores, scoped ask rule), short LinkedIn notes cut from them, and his own Today-page edits adopted for everyone (items 111, 152).
+- **11-27:** the founding-seat ask is a 5-minute recorded chat, not 20.
 
 ## n8n workflows owned by this project
 
